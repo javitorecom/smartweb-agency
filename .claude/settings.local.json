@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth *)",
+      "Bash(git -C \"/Users/victoriagarciaparron/Documents/web smartweb agency\" status)"
+    ]
+  }
+}
